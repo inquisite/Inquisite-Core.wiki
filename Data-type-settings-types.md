@@ -41,9 +41,9 @@ a yes/no checkbox]. Default is _select_.
 * _default_ : a default value for the setting. Must be either "0" (false/no) or "1" (true/yes)
 
 ### List
-* _render_ : suggested way to render setting in a UI. Valid values are: _field_ [text input], _select_ [
-drop-down list; the _options_ option is always present when this is set]. Default is _field_.
-* _options_ : a dictionary of values to present in a drop-down list for this text setting. The dictionary keys should be display labels for the options; values will be used for the selected label.
-* _min_ : the minimum length of input allowed. Default is 0.
-* _max_ : the maximum length of input allowed. Default is 65535.
-* _default_ : a default value for the setting. If _render_ is _select_, then the default value must be present in the _options_ dictionary.
+* _render_ : suggested way to render setting in a UI. Valid values are: _select_ [
+drop-down list], _checkboxes_ [list of checkboxes; only valid for flat single-level lists]. Default is _select_.
+* _options_ : a dictionary of values to present in a drop-down list for this text setting. The dictionary keys should be display labels for the options; values will be used for the selected label. Values that are lists will be rendered as sub-lists.
+* _min_ : the minimum number of selected items to allow. Default is 0.
+* _max_ : the maximum number of selected items to allow. Default is unbounded.
+* _default_ : a default value or list of default values for the setting. All default values must be present in the _options_ dictionary.
