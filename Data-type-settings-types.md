@@ -53,3 +53,4 @@ drop-down list], _checkboxes_ [list of checkboxes; only valid for flat single-le
 * _min_ : the minimum number of selected items to allow. Default is 0.
 * _max_ : the maximum number of selected items to allow. Default is unbounded.
 * _default_ : a default value or list of default values for the setting. All default values must be present in the _options_ dictionary.
+* _dependency_ : A dictionary of dependency rules for selected values present in the list, similar to the option used for boolean elements except that the top-level values are list values rather than "0" and "1".
