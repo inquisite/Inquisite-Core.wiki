@@ -39,6 +39,12 @@ drop-down list; the _options_ option is always present when this is set]. Defaul
 a yes/no checkbox]. Default is _select_.
 * _options_ : a dictionary of values to present in a drop-down list when _render_ is set to _select_. The dictionary must have exactly two values, 0 for "no" and "1" for yes.
 * _default_ : a default value for the setting. Must be either "0" (false/no) or "1" (true/yes)
+* _dependency_ : A dictionary of dependency rules for each boolean value. For example:
+
+     { 0: { "show": ["setting_1", "setting_2"], "hide": ["setting_3"] },
+       1: { "show": ["setting_3"], "hide": ["setting_1"] } }
+     
+     will show _setting_1_ and _setting_2_ while hiding _setting_3_ when the boolean is set to "no"; when the boolean is set to "yes" _setting_3_ will be shown, _setting_1_ will be hidden while the state of _setting_2_ will be left unchanged.
 
 ### List
 * _render_ : suggested way to render setting in a UI. Valid values are: _select_ [
