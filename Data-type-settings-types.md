@@ -8,7 +8,13 @@ Settings have an underlying data type – the form of the stored value – corre
 
 List are always composed of text values or other lists.
 
-For each underlying type there are options:
+Each setting will have the following standard options:
+
+* _type_ : the underlying storage type for the setting. Valid values are _text_, _integer_, _float_, _boolean_ or _list_,
+* _label_ : the display label for the setting. 
+* _description_ : a longer form text description of the settin.
+
+For each underlying type there are type-specific options:
 
 ### Text
 * _render_ : suggested way to render setting in a UI. Valid values are: _field_ [text input], _select_ [
